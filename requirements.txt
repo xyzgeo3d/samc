@@ -1,0 +1,5 @@
+# PY environment (versions used in the paper)
+numpy==2.4.6
+scipy==1.17.1
+rasterio==1.4.4
+pyproj==3.7.2

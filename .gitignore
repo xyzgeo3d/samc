@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.tif
+*.hdf
+*.raw
+*.pth
+*.pt
+*.safetensors
+config/*.env
+!config/example.env
