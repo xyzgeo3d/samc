@@ -22,11 +22,13 @@ GLO-30 is used only to position each surface (three numbers per surface: east, n
 
 ## What to expect
 
-| | Sierra Nevada, 210 lidar plots (NMAD) |
-|---|---|
-| Standard ASTER chain | 8.6 m |
-| **SAMC** | **5.6 m** |
-| GLO-30 | 3.9 m |
+| | Sierra Nevada, 210 lidar plots (NMAD) | Kayseri (RMSE) |
+|---|---|---|
+| Standard ASTER chain | 8.6 m | 5.9 m |
+| **SAMC** | **5.6 m** | **2.9 m** |
+| GLO-30 | 3.9 m | 0.9 m |
+
+The two columns use different measures and should not be compared with each other. Much of the error of the standard chain in Kayseri comes from a single place; without it, the values are 3.8 m for the standard chain and 3.0 m for SAMC.
 
 GLO-30 is more accurate. SAMC is meant for dates that GLO-30 does not cover. Most of the gain comes from the common base surface; the gain over the best single matchers is only 0.13–0.16 m. If time is short, DIS alone on the common base surface is a fast alternative.
 
